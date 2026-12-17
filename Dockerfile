@@ -1,2 +1,5 @@
-FROM looplj/axonhub:v1.0.0-rc.5
+FROM looplj/axonhub:latest
+RUN apk update && \
+    apk upgrade zlib && \
+    rm -rf /var/cache/apk/*
 USER 10014
